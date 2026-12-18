@@ -71,6 +71,8 @@ python3 scripts/rename_sim.py                           # identity under simulat
 
 `evaluate` does not touch the saved state.
 
+`sh scripts/demo.sh` runs a short walk-through, pausing between steps. It processes two weekly files, shows one issue in detail with its reports, then adds week 3, where an issue comes `back`. The screen recording follows this script.
+
 ## 3. Tests
 
 ```bash
@@ -98,7 +100,7 @@ They also check the claims in DESIGN.md against the real labelled sample, which 
 | `crashcat/issues.py` | Cumulative stats, statuses, and the importance ranking. |
 | `crashcat/cli.py`, `render.py` | The command-line interface. |
 | `crashcat/evaluate.py` | Pairwise and B-cubed scoring against labels. |
-| `scripts/` | The experiments quoted in DESIGN.md. |
+| `scripts/` | The experiments quoted in DESIGN.md, and the demo walk-through. |
 | `tests/` | Unit and end-to-end tests, plus fixtures. |
 
 ## 5. Environment used
