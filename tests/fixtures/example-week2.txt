@@ -1,0 +1,28 @@
+=== report r_02 ===
+time: 2026-11-09T09:23:00Z
+release: 4.1.0
+user: u_2
+device: Pixel 8 (Android 15)
+crashed: yes
+
+java.lang.IllegalArgumentException: Cannot round NaN value.
+	at kotlin.math.MathKt__MathJVMKt.roundToInt(MathJVM.kt:1166)
+	at com.driftwood.journal.insights.MoodChart.drawAverage(MoodChart.kt:102)
+	at com.driftwood.journal.insights.MoodChart.onDraw(MoodChart.kt:61)
+	at android.view.Choreographer.doFrame(Choreographer.java:1207)
+	at android.os.Looper.loop(Looper.java:289)
+	at android.app.ActivityThread.main(ActivityThread.java:8162)
+
+=== report r_03 ===
+time: 2026-11-10T10:00:00Z
+release: 4.1.0
+user: u_3
+device: Pixel 8 (Android 15)
+crashed: yes
+
+java.net.SocketTimeoutException: timeout
+	at okhttp3.internal.http2.Http2Stream$StreamTimeout.newTimeoutException(Http2Stream.kt:675)
+	at com.driftwood.journal.sync.SyncClient.push(SyncClient.kt:88)
+	at com.driftwood.journal.sync.SyncWorker.doWork(SyncWorker.kt:41)
+	at androidx.work.CoroutineWorker$startWork$1.invokeSuspend(CoroutineWorker.kt:68)
+

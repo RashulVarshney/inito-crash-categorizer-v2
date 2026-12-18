@@ -1,0 +1,13 @@
+=== report r_04 ===
+time: 2026-11-17T10:00:00Z
+release: 4.1.0
+user: u_4
+device: Pixel 8 (Android 15)
+crashed: yes
+
+java.net.SocketTimeoutException: timeout
+	at okhttp3.internal.http2.Http2Stream$StreamTimeout.newTimeoutException(Http2Stream.kt:675)
+	at com.driftwood.journal.sync.SyncClient.push(SyncClient.kt:88)
+	at com.driftwood.journal.sync.SyncWorker.doWork(SyncWorker.kt:41)
+	at androidx.work.CoroutineWorker$startWork$1.invokeSuspend(CoroutineWorker.kt:68)
+
