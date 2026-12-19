@@ -111,7 +111,7 @@ I built and ran this on Zorin OS 18.2 (based on Ubuntu 24.04) with Python 3.12.3
 
 ## How I used AI
 
-I built this with Claude Code as a pair programmer. It read the brief and studied the dataset with me, summarised the labelled issues, listed the exception types and crash locations per release, and found the renames in 4.3.0. 
+I built this with Claude Code as a pair programmer. It studied the dataset with me, summarised the labelled issues, listed the exception types and crash locations per release, and found the renames in 4.3.0. 
 
 I directed the design and checked every decision against the data. Eg: choosing an explainable exact signature over similarity clustering; the release-ordering rule for renames; treating an exception-type change as a new issue; counting people rather than reports.
 
